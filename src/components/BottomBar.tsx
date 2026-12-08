@@ -67,6 +67,7 @@ export function BottomBar() {
           </label>
           <input id="project-title" className="title-input" value={title} maxLength={80} onChange={(e) => edit('title', (p) => void (p.title = e.target.value))} data-testid="project-title" />
           <SaveStatus />
+          <span className="made-by" data-testid="made-by">Made by <strong>CLMV</strong></span>
         </div>
       </div>
       <div className="bottom-templates hide-md">

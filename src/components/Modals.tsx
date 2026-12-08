@@ -187,6 +187,7 @@ export function HelpModal() {
             geometry. Light sequences are a digital simulation. Effects such as "rotor-inspired" do not document how artisans actually build or wire their lanterns.
           </p>
           <p>This is not a guide to building or wiring real lanterns. Electrical and structural work needs qualified professionals.</p>
+          <p className="made-by-about">Made by <strong>CLMV</strong>.</p>
         </section>
       </div>
     </Modal>

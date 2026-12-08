@@ -340,3 +340,8 @@ input[type='color'] { width: 46px; height: 34px; border: 1px solid var(--line); 
   .brand .logo { width: 36px; height: 36px; }
   .play-btn.big { padding: 0 14px; font-size: 1rem; }
 }
+
+/* credit */
+.made-by { display: block; font-size: 0.74rem; color: var(--text-dim); padding-left: 6px; letter-spacing: 0.04em; }
+.made-by strong, .made-by-about strong, .menu-credit strong { color: var(--gold); }
+.menu-credit { margin: 4px 0 0; padding: 8px 12px 4px; border-top: 1px solid var(--line); font-size: 0.8rem; color: var(--text-dim); }

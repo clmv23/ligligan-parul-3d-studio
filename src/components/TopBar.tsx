@@ -90,6 +90,7 @@ export function TopBar() {
           <button role="menuitem" type="button" onClick={() => (set('tab', 'preview'), setMenu(false))}>
             <Icon name="eye" /> Preview & export
           </button>
+          <p className="menu-credit">Made by <strong>CLMV</strong></p>
         </div>
       )}
     </header>
