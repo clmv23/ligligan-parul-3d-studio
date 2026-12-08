@@ -1,0 +1,11 @@
+{
+  "package_type": "claude-code-handoff",
+  "application_already_implemented": false,
+  "source_pictures": {
+    "desktop": "reference_images/desktop_parol_studio.png",
+    "mobile": "reference_images/mobile_parol_studio.png"
+  },
+  "specification_version": 1,
+  "source_files_created": "documentation, images, and JSON fixtures only",
+  "notes": "Do not confuse handoff integrity checks with functional tests of the yet-to-be-developed application."
+}

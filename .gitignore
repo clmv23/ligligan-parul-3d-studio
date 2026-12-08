@@ -1,0 +1,13 @@
+node_modules
+dist
+test-results
+playwright-report
+*.local
+.env*
+*.mp3
+*.wav
+*.webm
+
+.vercel
+e2e-shots
+*.tsbuildinfo

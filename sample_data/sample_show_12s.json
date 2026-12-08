@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "sample-festival-show",
+  "title": "Festival Lights - Sample 12s",
+  "durationMs": 12000,
+  "bpm": 120,
+  "beatOffsetMs": 0,
+  "loop": true,
+  "tracks": [
+    {
+      "id": "track-center",
+      "groupId": "center-star",
+      "label": "Center Star",
+      "enabled": true,
+      "events": [
+        {
+          "id": "c1",
+          "startMs": 0,
+          "durationMs": 3000,
+          "effect": "pulse",
+          "color": "#ffd34a",
+          "intensity": 0.85,
+          "easing": "smooth"
+        },
+        {
+          "id": "c2",
+          "startMs": 9000,
+          "durationMs": 3000,
+          "effect": "allOn",
+          "color": "#ffe379",
+          "intensity": 0.8,
+          "easing": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "track-inner",
+      "groupId": "inner-petals",
+      "label": "Inner Petals",
+      "enabled": true,
+      "events": [
+        {
+          "id": "i1",
+          "startMs": 0,
+          "durationMs": 3000,
+          "effect": "wave",
+          "color": "#ff62bc",
+          "intensity": 0.85,
+          "easing": "smooth"
+        },
+        {
+          "id": "i2",
+          "startMs": 6000,
+          "durationMs": 3000,
+          "effect": "pulse",
+          "color": "#ef39a0",
+          "intensity": 0.85,
+          "easing": "smooth"
+        },
+        {
+          "id": "i3",
+          "startMs": 9000,
+          "durationMs": 3000,
+          "effect": "allOn",
+          "color": "#ff8bd7",
+          "intensity": 0.8,
+          "easing": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "track-mid",
+      "groupId": "middle-ring",
+      "label": "Middle Ring",
+      "enabled": true,
+      "events": [
+        {
+          "id": "m1",
+          "startMs": 3000,
+          "durationMs": 3000,
+          "effect": "chase",
+          "color": "#3ce6ff",
+          "intensity": 0.85,
+          "easing": "smooth"
+        },
+        {
+          "id": "m2",
+          "startMs": 9000,
+          "durationMs": 3000,
+          "effect": "allOn",
+          "color": "#53deff",
+          "intensity": 0.75,
+          "easing": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "track-outerpetal",
+      "groupId": "outer-petals",
+      "label": "Outer Petals",
+      "enabled": true,
+      "events": [
+        {
+          "id": "o1",
+          "startMs": 3000,
+          "durationMs": 3000,
+          "effect": "wave",
+          "color": "#ffab4f",
+          "intensity": 0.85,
+          "easing": "smooth"
+        },
+        {
+          "id": "o2",
+          "startMs": 9000,
+          "durationMs": 3000,
+          "effect": "allOn",
+          "color": "#ffbe69",
+          "intensity": 0.75,
+          "easing": "smooth"
+        }
+      ]
+    },
+    {
+      "id": "track-outerring",
+      "groupId": "outer-ring",
+      "label": "Outer Ring",
+      "enabled": true,
+      "events": [
+        {
+          "id": "r1",
+          "startMs": 6000,
+          "durationMs": 3000,
+          "effect": "ripple",
+          "color": "#a775ff",
+          "intensity": 0.85,
+          "easing": "smooth"
+        },
+        {
+          "id": "r2",
+          "startMs": 9000,
+          "durationMs": 3000,
+          "effect": "allOn",
+          "color": "#b17aff",
+          "intensity": 0.72,
+          "easing": "smooth"
+        }
+      ]
+    }
+  ]
+}

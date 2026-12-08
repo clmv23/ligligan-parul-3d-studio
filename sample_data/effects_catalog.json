@@ -1,0 +1,37 @@
+[
+  {
+    "id": "allOn",
+    "label": "All-On",
+    "description": "One group glows steadily for the event duration; suitable for finale."
+  },
+  {
+    "id": "pulse",
+    "label": "Pulse",
+    "description": "Smooth brightness rises and falls, with reduced-flashing speed cap."
+  },
+  {
+    "id": "chase",
+    "label": "Chase",
+    "description": "A moving window lights successive angular segment indices."
+  },
+  {
+    "id": "ripple",
+    "label": "Ripple",
+    "description": "Concentric radius bands highlight outward progression."
+  },
+  {
+    "id": "spiral",
+    "label": "Spiral",
+    "description": "Angular phase and radius jointly drive rotation-like illumination."
+  },
+  {
+    "id": "wave",
+    "label": "Wave",
+    "description": "Soft moving sinusoidal brightness around the circle."
+  },
+  {
+    "id": "starburst",
+    "label": "Starburst",
+    "description": "Radial spoke illumination expands gently from center."
+  }
+]

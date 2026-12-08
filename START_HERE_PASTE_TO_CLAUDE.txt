@@ -1,0 +1,43 @@
+You are my senior React, TypeScript, Three.js, UX and browser-based animation engineer. Build a WORKING interactive web app in THIS VS Code folder named "Ligligan Parul 3D Studio" (working title) inspired by the giant lantern artistry of San Fernando, Pampanga, Philippines.
+
+FIRST read every file listed below and inspect the reference images BEFORE writing application code:
+- CLAUDE.md
+- docs/PRODUCT_REQUIREMENTS.md
+- docs/3D_PAROL_GEOMETRY.md
+- docs/LIGHTING_SEQUENCER_SPEC.md
+- docs/UX_DESIGN_SPEC.md
+- docs/LOCAL_AUDIO_SAVE_EXPORT.md
+- docs/TECH_ARCHITECTURE.md
+- docs/IMPLEMENTATION_PHASES.md
+- docs/TEST_AND_ACCEPTANCE.md
+- docs/FREE_VERCEL_DEPLOYMENT.md
+- docs/CULTURE_ASSETS_AND_LICENSES.md
+- reference_images/IMAGE_GUIDE.md
+- sample_data/*.json
+- reference_images/desktop_parol_studio.png
+- reference_images/mobile_parol_studio.png
+
+GOAL: a genuinely interactive 3D giant lantern creation and animated light-show studio. It is NOT a static gallery, video, flat 2D poster, or screenshot reproduction.
+
+HARD REQUIREMENTS:
+1. USE Vite + React + TypeScript + Three.js / React Three Fiber. Deliver a static client-only build that runs on Vercel Hobby for eligible personal/noncommercial use within platform limits. NO required database, paid API, auth, secret keys, serverless function, subscription, cloud storage, metered service, or third-party runtime dependency that needs an account.
+2. The lantern MUST be THREE-DIMENSIONAL. Build actual layered meshes with depth: circular support ring/back structure, dimensional star/petal/diamond modules, front and back materials and light bulbs, enough separation to see layers from side and back. Avoid one flat texture, one plane image, or a fake 3D tilt effect. The screenshot images are VISUAL REFERENCES, not 3D model files.
+3. Users can orbit, pan, zoom, reset camera, switch Front/Side/Back presets, change parol size and layer depth, select layers/groups, hide/isolate parts, choose preset patterns, edit palette and bulb colors, turn groups on/off, and switch Day/Night/Festival preview. User operations must change actual 3D geometry/materials.
+4. Lighting must be REAL and deterministic: grouped emissive bulbs rendered efficiently, not thousands of PointLights. Build a multi-lane timeline editor with tracks for Center Star, Inner Petals, Middle Ring, Outer Petals, Outer Ring; editable keyframes/blocks, play/pause/stop/scrub, loop, tempo and speed. The running timeline must update specific 3D bulbs/groups according to its actual data.
+5. Provide meaningful animation presets: Chase, Pulse, Ripple, Spiral, Starburst, Wave and All-On, grounded in group/segment indices. Users can adjust start, duration, color and intensity. No pretend controls; buttons and sliders must function.
+6. Optional local audio playback: import an audio file from the user's device; do not upload/store the audio remotely. Provide manual BPM, beat offset and timeline sync based on the real local audio playback position. Automatic beat detection is optional, not promised; do not claim music sync until tested. Respect autoplay restrictions. No copyrighted demo songs.
+7. Save/load projects locally (IndexedDB recommended), autosave and JSON export/import with schema version and validation. Allow PNG screenshot export. Optional best-effort WebM recording only if browser supports it; no need for MP4 or paid encoding. Explain saved data is per-device and can be lost if browser data is cleared.
+8. Responsive: premium polished dark purple/navy + neon warm gold/pink/cyan UI. Sidebar for build/patterns, central dominant 3D viewer, right sequencer on desktop; mobile tabbed/stacked controls. Accessible: keyboard controls, clear text, color-independent status, reduced motion, no dangerous intense flashes by default.
+9. Use shapes made with parametric Three.js geometry and original/procedural designs, rather than scraping actual giant-lantern photos or requiring a large licensed GLB. Include attribution notes when third-party assets are added, and do not present this as an official festival application.
+10. Seed at least 3 usable, visually distinct templates and one complete 12-second multitrack lighting show from sample_data. Implement a guided First Parol tutorial and a Festival Preview mode.
+11. Tests MUST cover geometry having meaningful depth, serialized save/restore, deterministic sequencing at fixed times, brightness/group mappings, scrub+loop, successful Vite production build, deployed SPA navigation, and mobile. Never claim a feature/test passed unless you verified it.
+12. Budget: zero required recurring service cost. Tell me BEFORE introducing anything paid or metered. Do not automatically deploy or create external accounts. Use optimized textures/assets and lazy loading so free-hosting bandwidth stays reasonable.
+
+WORKFLOW:
+- Inspect package and outline an implementation checklist in 5-10 bullets.
+- Scaffold real app source in this folder; install dependencies; implement the first vertical slice end-to-end (real layered 3D parol + one editable lighting track + controls + local save), then extend per docs.
+- Prefer correctly working mechanics over an elaborate but unclickable UI. Build and test in short phases. Use sample data as test fixtures and UI defaults.
+- Run `npm run test`, `npm run build`, and `npm run preview` (or explain a clearly identified environmental blocker). Verify no broken dependencies, console errors, or empty 3D scene. Fix issues discovered.
+- Give the user concise commands to run locally, describe implemented and deferred features honestly, and include steps for deployment to Vercel with the `dist` output directory.
+
+START IMPLEMENTING NOW. Do not stop after a plan and do not generate only a mockup.

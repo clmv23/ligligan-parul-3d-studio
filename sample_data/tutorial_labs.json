@@ -1,0 +1,98 @@
+[
+  {
+    "id": "lab1",
+    "title": "Your First Giant Circle",
+    "goal": "Load a basic giant circular parol and orbit it in true 3D.",
+    "steps": [
+      "Choose Classic Circular",
+      "Inspect Front, Side and Back",
+      "Locate the rear structure",
+      "Reset to Front view"
+    ],
+    "check": "Camera presets and actual depth visible"
+  },
+  {
+    "id": "lab2",
+    "title": "Petal and Star Layers",
+    "goal": "Add and reshape a petal layer.",
+    "steps": [
+      "Select Inner Petals",
+      "Increase count by 2",
+      "Change depthZ",
+      "Verify visible side separation"
+    ],
+    "check": "Updated mesh layout persists"
+  },
+  {
+    "id": "lab3",
+    "title": "Color Your Parol",
+    "goal": "Assign unique panel and bulb colors.",
+    "steps": [
+      "Choose a warm center color",
+      "Change Middle Ring to cyan",
+      "Change Outer Petals to orange",
+      "Save project"
+    ],
+    "check": "Changed colors visible in scene"
+  },
+  {
+    "id": "lab4",
+    "title": "First Light Pattern",
+    "goal": "Make a functional three-second center pulse.",
+    "steps": [
+      "Select Center track",
+      "Add a Pulse event at 0s",
+      "Set duration 3s and intensity 0.7",
+      "Play and scrub"
+    ],
+    "check": "Center group brightness changes with time"
+  },
+  {
+    "id": "lab5",
+    "title": "Two Independent Tracks",
+    "goal": "Create a chase that does not affect the center.",
+    "steps": [
+      "Add Chase in Middle Ring at 3s",
+      "Mute Center track",
+      "Play and inspect group isolation",
+      "Unmute and replay"
+    ],
+    "check": "Tracks remain independent"
+  },
+  {
+    "id": "lab6",
+    "title": "Festival Finale",
+    "goal": "Create a gentle finale for the 12-second sample show.",
+    "steps": [
+      "At 9s add All-On to 3 groups",
+      "Enable reduced-flashing mode",
+      "Preview at Night",
+      "Pause and export PNG"
+    ],
+    "check": "Show plays and capture reflects scene"
+  },
+  {
+    "id": "lab7",
+    "title": "Optional Local Music",
+    "goal": "Sync timeline to local sound without uploads.",
+    "steps": [
+      "Choose a local audio file",
+      "Set manual BPM",
+      "Start via Play button",
+      "Check timeline follows playback"
+    ],
+    "check": "No remote audio upload"
+  },
+  {
+    "id": "lab8",
+    "title": "Backup and Restore",
+    "goal": "Safely export/import your editable parol.",
+    "steps": [
+      "Save locally",
+      "Export project JSON",
+      "Import into a new project",
+      "Compare geometry and show"
+    ],
+    "check": "Serialized data roundtrip succeeds"
+  }
+]

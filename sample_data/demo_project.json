@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "id": "demo-project-001",
+  "title": "My First Parol",
+  "createdAt": "2026-12-08T00:00:00Z",
+  "updatedAt": "2026-12-08T00:00:00Z",
+  "geometry": {
+    "radius": 4.0,
+    "frameDepth": 0.25,
+    "rimThickness": 0.12,
+    "layers": [
+      {
+        "id": "center-star",
+        "motif": "star5",
+        "count": 1,
+        "radius": 0.25,
+        "scale": 1.0,
+        "depthZ": 0.7,
+        "thickness": 0.18,
+        "bulbsPerMotif": 22,
+        "panelColor": "#ffd06a",
+        "lightColor": "#ffca42"
+      },
+      {
+        "id": "inner-petals",
+        "motif": "petal",
+        "count": 12,
+        "radius": 1.3,
+        "scale": 0.8,
+        "depthZ": 0.48,
+        "thickness": 0.13,
+        "bulbsPerMotif": 10,
+        "panelColor": "#ff47b8",
+        "lightColor": "#ff3cba"
+      },
+      {
+        "id": "middle-ring",
+        "motif": "diamond",
+        "count": 16,
+        "radius": 2.36,
+        "scale": 0.75,
+        "depthZ": 0.3,
+        "thickness": 0.12,
+        "bulbsPerMotif": 10,
+        "panelColor": "#05c8f3",
+        "lightColor": "#17daff"
+      },
+      {
+        "id": "outer-petals",
+        "motif": "kite",
+        "count": 20,
+        "radius": 3.2,
+        "scale": 0.7,
+        "depthZ": 0.15,
+        "thickness": 0.1,
+        "bulbsPerMotif": 12,
+        "panelColor": "#ff8f2f",
+        "lightColor": "#ffbb36"
+      },
+      {
+        "id": "outer-ring",
+        "motif": "ring",
+        "count": 1,
+        "radius": 3.92,
+        "scale": 1.0,
+        "depthZ": -0.06,
+        "thickness": 0.11,
+        "bulbsPerMotif": 76,
+        "panelColor": "#944ef6",
+        "lightColor": "#b677ff"
+      }
+    ]
+  },
+  "sceneSettings": {
+    "environment": "night",
+    "camera": "front",
+    "quality": "auto",
+    "reducedFlashing": true
+  },
+  "show": {
+    "schemaVersion": 1,
+    "id": "sample-festival-show",
+    "title": "Festival Lights - Sample 12s",
+    "durationMs": 12000,
+    "bpm": 120,
+    "beatOffsetMs": 0,
+    "loop": true,
+    "tracks": [
+      {
+        "id": "track-center",
+        "groupId": "center-star",
+        "label": "Center Star",
+        "enabled": true,
+        "events": [
+          {
+            "id": "c1",
+            "startMs": 0,
+            "durationMs": 3000,
+            "effect": "pulse",
+            "color": "#ffd34a",
+            "intensity": 0.85,
+            "easing": "smooth"
+          },
+          {
+            "id": "c2",
+            "startMs": 9000,
+            "durationMs": 3000,
+            "effect": "allOn",
+            "color": "#ffe379",
+            "intensity": 0.8,
+            "easing": "smooth"
+          }
+        ]
+      },
+      {
+        "id": "track-inner",
+        "groupId": "inner-petals",
+        "label": "Inner Petals",
+        "enabled": true,
+        "events": [
+          {
+            "id": "i1",
+            "startMs": 0,
+            "durationMs": 3000,
+            "effect": "wave",
+            "color": "#ff62bc",
+            "intensity": 0.85,
+            "easing": "smooth"
+          },
+          {
+            "id": "i2",
+            "startMs": 6000,
+            "durationMs": 3000,
+            "effect": "pulse",
+            "color": "#ef39a0",
+            "intensity": 0.85,
+            "easing": "smooth"
+          },
+          {
+            "id": "i3",
+            "startMs": 9000,
+            "durationMs": 3000,
+            "effect": "allOn",
+            "color": "#ff8bd7",
+            "intensity": 0.8,
+            "easing": "smooth"
+          }
+        ]
+      },
+      {
+        "id": "track-mid",
+        "groupId": "middle-ring",
+        "label": "Middle Ring",
+        "enabled": true,
+        "events": [
+          {
+            "id": "m1",
+            "startMs": 3000,
+            "durationMs": 3000,
+            "effect": "chase",
+            "color": "#3ce6ff",
+            "intensity": 0.85,
+            "easing": "smooth"
+          },
+          {
+            "id": "m2",
+            "startMs": 9000,
+            "durationMs": 3000,
+            "effect": "allOn",
+            "color": "#53deff",
+            "intensity": 0.75,
+            "easing": "smooth"
+          }
+        ]
+      },
+      {
+        "id": "track-outerpetal",
+        "groupId": "outer-petals",
+        "label": "Outer Petals",
+        "enabled": true,
+        "events": [
+          {
+            "id": "o1",
+            "startMs": 3000,
+            "durationMs": 3000,
+            "effect": "wave",
+            "color": "#ffab4f",
+            "intensity": 0.85,
+            "easing": "smooth"
+          },
+          {
+            "id": "o2",
+            "startMs": 9000,
+            "durationMs": 3000,
+            "effect": "allOn",
+            "color": "#ffbe69",
+            "intensity": 0.75,
+            "easing": "smooth"
+          }
+        ]
+      },
+      {
+        "id": "track-outerring",
+        "groupId": "outer-ring",
+        "label": "Outer Ring",
+        "enabled": true,
+        "events": [
+          {
+            "id": "r1",
+            "startMs": 6000,
+            "durationMs": 3000,
+            "effect": "ripple",
+            "color": "#a775ff",
+            "intensity": 0.85,
+            "easing": "smooth"
+          },
+          {
+            "id": "r2",
+            "startMs": 9000,
+            "durationMs": 3000,
+            "effect": "allOn",
+            "color": "#b17aff",
+            "intensity": 0.72,
+            "easing": "smooth"
+          }
+        ]
+      }
+    ]
+  },
+  "localAudioMetadata": null
+}
